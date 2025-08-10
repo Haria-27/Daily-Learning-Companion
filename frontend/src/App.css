@@ -1,0 +1,41 @@
+body {
+  background: #1f2937;
+}
+
+h1 {
+  text-align: center;
+  color: #f9fafb;
+}
+
+h4 {
+  text-align: center;
+  color: #f9fafb;
+}
+
+.topic-options {
+  display: flex;
+  gap: 4em;
+  justify-content: center;
+}
+
+.topic-1,
+.topic-2,
+.topic-3 {
+  background-color: #0ea5e9;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.topic-1:hover,
+.topic-2:hover,
+.topic-3:hover {
+  transform: translateY(2px);
+}
